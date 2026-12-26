@@ -294,23 +294,9 @@ PVZ_v3/
 
 ## 许可证
 
-本项目原创源代码及文档采用 **[MIT + No Capture License (MITNC-1.1)](./LICENSE)** 许可协议。
+本项目原创源代码及文档采用 **[MIT + No Capture License (MITNC-1.1)](./LICENSE)**（`LicenseRef-MITNC-1.1`，源码可用协议，非 OSI 开源协议）。
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
-
-- **协议标识符**：`SPDX-License-Identifier: LicenseRef-MITNC-1.1`
-- **版权声明**：`Copyright (c) 2022-2026 Tianeo`
-- **协议性质**：Source-Available License（源码可用协议，**非 OSI 认证的开源协议**）。
-
-### 核心条款摘要（以英文原文为准）
-
-- **对非排除方完全宽松免费**：这里的 `NC` 指 **No Capture（禁止攫取/圈占）**，**并非** Creative Commons 的非商业限制（NonCommercial）。任何未被排除的个人、团队、高校及企业均可免费使用、复制、修改、合并、发布、分发、再许可甚至商业使用本项目。
-- **权利保留与排除规则**：本协议明确保留所有文本与数据挖掘权利（含欧盟指令 `EU 2019/790 Art. 4(3)` 及全球等效法规）。对于基于公开第三方作品训练通用/基础 AI 模型，并实施**不对称研究限制**或**不对称 VIP 门控**的实体及其受控集团（Excluded Party），本协议不授予任何许可；若其连续 30 天公开且可验证地停止相关行为，则后续权利可依约自动恢复。
-- **保留声明与免责**：任何副本或衍生作品（Covered Artifact）均须保留版权声明、完整 `LICENSE` 文本及 SPDX 标识符。本软件按「原样」（AS IS）提供，不附带任何明示或暗示的担保。
-
-完整且具法律效力的条款请参阅本仓库根目录的 [`LICENSE`](./LICENSE) 文件或官方协议页面 [the-shop/mitnc (v1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
-
-> 本摘要仅供参考，不构成法律意见；如本摘要与英文许可证原文存在差异，以 [`LICENSE`](./LICENSE) 原文为准。
+完整条款请查阅根目录 [`LICENSE`](./LICENSE) 文件或 [the-shop/mitnc (v1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
 
 ---
 
