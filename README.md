@@ -44,6 +44,10 @@
 - [植物与实体图鉴](#植物与实体图鉴)
 - [项目结构](#项目结构)
 - [技术栈与第三方依赖](#技术栈与第三方依赖)
+- [常见问题](#常见问题)
+- [学术诚信与使用说明](#学术诚信与使用说明)
+- [致谢与声明](#致谢与声明)
+- [许可证](#许可证)
 
 ---
 
@@ -235,3 +239,81 @@ PVZ_v3/
 | **PreloadJS** | 统一预加载图片与背景音乐资源 | [CreateJS](https://createjs.com/)（内置于 `libs/preloadjs.js`） |
 | **SoundJS** | 音频播放支持 | [CreateJS](https://createjs.com/)（内置于 `libs/soundjs.js`） |
 | **TweenJS** | 镜头平移、铺草坪卷轴、淡入淡出、阳光下落动画 | [CreateJS](https://createjs.com/)（内置于 `libs/tweenjs.js`） |
+
+---
+
+## 常见问题
+
+<details>
+<summary><strong>1. 直接双击 <code>index.html</code> 后画面黑屏或无法加载模块？</strong></summary>
+
+项目使用 ES Modules（<code>&lt;script type="module"&gt;</code>），浏览器出于安全策略会拦截 <code>file://</code> 协议下的模块导入与资源预加载。请按照「<a href="#本地运行">本地运行</a>」使用 Python 或 Node.js 启动本地 HTTP 服务后访问 <code>http://localhost:8080</code>。
+</details>
+
+<details>
+<summary><strong>2. 语音识别没有反应或提示未授予麦克风权限？</strong></summary>
+
+- 请确认使用 <strong>Google Chrome</strong> 浏览器，并在地址栏左侧权限设置中允许麦克风；
+- 若通过非 <code>localhost</code> 的 HTTP 地址访问，请将地址加入 <code>chrome://flags/#unsafely-treat-insecure-origin-as-secure</code> 后重启浏览器；
+- 若网络或浏览器休眠导致语音中断，可点击页面下方的 <strong>「重新激活音频服务」</strong> 按钮；
+- <code>webkitSpeechRecognition</code> 在部分网络环境下依赖浏览器厂商的云端语音识别服务，如无法连接可直接使用鼠标交互游玩。
+</details>
+
+<details>
+<summary><strong>3. 为什么说出「在第3行第4列种植向日葵」没反应？</strong></summary>
+
+- 请检查当前是否处于<strong>第一关</strong>：第一关仅开放第 3 行且只配备豌豆射手，完整 5 行草坪与全部 7 种植物需进入<strong>第二关</strong>体验；
+- 语音识别结果有时会将数字转写为中文数字，若触发失败可尝试发音清晰并重新点击「重新激活音频服务」。
+</details>
+
+<details>
+<summary><strong>4. 为什么初始阳光有 <code>30000</code>？</strong></summary>
+
+<code>js/Storage/Storage.js</code> 中将初始阳光设为 <code>30000</code>，方便在课程展示与声控测试时快速种植各类植物，无需等待阳光积累。
+</details>
+
+---
+
+## 学术诚信与使用说明
+
+本项目最初作为杭州电子科技大学数字媒体技术专业《交互动画基础》课程设计作品发布，旨在分享实现思路与学习参考：
+
+- 欢迎阅读源码、交流想法、研究交互设计或进行二次创作；
+- **切勿抄袭**：请勿将本项目代码直接作为课程作业、毕业设计或考试成果提交。
+
+---
+
+## 致谢与声明
+
+- 感谢 **杭州电子科技大学 数字媒体技术专业《交互动画基础》** 课程提供的创作背景。
+- `libs/` 目录下的 [CreateJS](https://createjs.com/)（EaselJS、PreloadJS、SoundJS、TweenJS）遵循其原始版权与许可协议（Copyright (c) 2010 gskinner.com, inc.），不在 MITNC-1.1 重新授权范围内。
+- 游戏中使用的《植物大战僵尸》相关美术与音频素材版权归原作者所有，本项目仅用于课程学习与技术演示。
+- 如发现问题或有改进建议，欢迎通过 GitHub [Issues](https://github.com/ttianeo/PVZ_v3/issues) 交流反馈。
+
+---
+
+## 许可证
+
+本项目原创源代码及文档采用 **[MIT + No Capture License (MITNC-1.1)](./LICENSE)** 许可协议。
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+- **协议标识符**：`SPDX-License-Identifier: LicenseRef-MITNC-1.1`
+- **版权声明**：`Copyright (c) 2022-2026 Tianeo`
+- **协议性质**：Source-Available License（源码可用协议，**非 OSI 认证的开源协议**）。
+
+### 核心条款摘要（以英文原文为准）
+
+- **对非排除方完全宽松免费**：这里的 `NC` 指 **No Capture（禁止攫取/圈占）**，**并非** Creative Commons 的非商业限制（NonCommercial）。任何未被排除的个人、团队、高校及企业均可免费使用、复制、修改、合并、发布、分发、再许可甚至商业使用本项目。
+- **权利保留与排除规则**：本协议明确保留所有文本与数据挖掘权利（含欧盟指令 `EU 2019/790 Art. 4(3)` 及全球等效法规）。对于基于公开第三方作品训练通用/基础 AI 模型，并实施**不对称研究限制**或**不对称 VIP 门控**的实体及其受控集团（Excluded Party），本协议不授予任何许可；若其连续 30 天公开且可验证地停止相关行为，则后续权利可依约自动恢复。
+- **保留声明与免责**：任何副本或衍生作品（Covered Artifact）均须保留版权声明、完整 `LICENSE` 文本及 SPDX 标识符。本软件按「原样」（AS IS）提供，不附带任何明示或暗示的担保。
+
+完整且具法律效力的条款请参阅本仓库根目录的 [`LICENSE`](./LICENSE) 文件或官方协议页面 [the-shop/mitnc (v1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
+
+> 本摘要仅供参考，不构成法律意见；如本摘要与英文许可证原文存在差异，以 [`LICENSE`](./LICENSE) 原文为准。
+
+---
+
+<div align="center">
+  <sub>Made with ❤️ by a human · Licensed under <a href="./LICENSE">MITNC-1.1</a></sub>
+</div>
