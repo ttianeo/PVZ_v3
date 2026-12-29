@@ -223,8 +223,7 @@ PVZ_v3/
 │   └── tweenjs.js              # 补间动画引擎
 ├── index.html                  # 页面入口、Canvas 与语音提示 UI
 ├── LICENSE                     # MITNC-1.1 许可证全文
-├── README.md                   # 项目说明文档
-└── 课程设计报告模板.doc        # 课程设计文档模板
+└── README.md                   # 项目说明文档
 ```
 
 ---
